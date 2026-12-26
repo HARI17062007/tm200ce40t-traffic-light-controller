@@ -14,12 +14,10 @@ Hybrid state-machine traffic light controller in **EcoStruxure Machine Expert �
 ## Rung Architecture
 - **Max-green rungs**: `%TM0` (NS) and `%TM2` (EW) cap green time when opposing traffic is waiting.
 - **Instant-bypass rungs**: Dedicated helper rungs cut active green immediately via `S`/`R` coils when the active lane is empty (`NOT` sensor) and opposing demand is present, avoiding parallel-timer compiler errors.
+# Sensor-Actuated Traffic Light Controller (TM200CE40T)
 
-## Repository Files
-- TRAFFIC LIGHT TM200CE40T.smbp
-- RECORDING.mp4
-- RUNG 0-4.png
-- RUNG 5-8.png
-- RUNG 9-12.png
-- DEVICE DESCRIPTION.png
-- DIGITAL INPUTS.png
+## Repository Contents
+- `TRAFFIC LIGHT TM200CE40T.smbp` — EcoStruxure Machine Expert – Basic project file
+- `RECORDING.mp4` — Simulation walkthrough
+- `RUNG 0-4.png`, `RUNG 5-8.png`, `RUNG 9-12.png` — Ladder logic captures
+- `DEVICE DESCRIPTION.png`, `DIGITAL INPUTS.png` — Target and input configuration captures
